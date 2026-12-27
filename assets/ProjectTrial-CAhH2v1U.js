@@ -1,4 +1,4 @@
-import{u as k,a as o,j as n,z as v,X as b,Y as h}from"./index-BJYy1xDp.js";import{c as p}from"./AdvancedDesk-BVbWOopY.js";import C,{runtimeLicense as N}from"./_virtual_island-runner-CONiGd2Q.js";import{t as S}from"./Report-DQCTpNEU.js";import{s as g,b as z,e as L,a as P,g as O,h as _,f as I}from"./advanced-BacO6kN8.js";import"./desk-Ko36Fe1U.js";const J=`<!doctype html>
+import{u as k,a as o,j as n,z as v,X as b,Y as h}from"./index-QeRvHq5V.js";import{c as p}from"./AdvancedDesk-BBPT0KOc.js";import C,{runtimeLicense as N}from"./_virtual_island-runner-CONiGd2Q.js";import{t as S}from"./Report-_QQa0o99.js";import{s as g,b as z,e as L,a as P,g as O,h as _,f as I}from"./advanced-C9paWdZu.js";import"./desk-9-CZBdVR.js";const J=`<!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />

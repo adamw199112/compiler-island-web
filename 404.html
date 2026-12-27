@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>没找到这个页面 · 编译器小岛</title>
+    <style>
+      body {
+        max-width: 32rem;
+        margin: 16vh auto;
+        padding: 1.5rem;
+        font:
+          1.1rem/1.8 system-ui,
+          sans-serif;
+        color: #182d42;
+        background: #fffbed;
+      }
+      a {
+        color: #006b60;
+        margin-right: 1em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>没找到这个页面</h1>
+    <p>可以从冒险地图继续学习，浏览器里保存的进度还在。</p>
+    <a href="/compiler-island-web/index.html">回到冒险地图</a>
+    <a href="/compiler-island-web/game/">游戏闯关</a>
+    <script>
+      // 某些分享工具会把 # 编码为 %23，或把原来的片段当成路径。
+      const route = location.pathname.match(
+        /^\/compiler-island-web\/(?:index\.html)?(?:%23\/)?(game|list|lab(?:\/program(?:\/\d+)?)?|workshop(?:\/(?:advanced|final))?|(?:learn|map)\/\d+)?\/?$/,
+      )
+      if (route && (route[1] || location.pathname.includes('%23'))) {
+        location.replace('/compiler-island-web/index.html#/' + (route[1] || ''))
+      }
+    </script>
+  </body>
+</html>
